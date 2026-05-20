@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Sederhana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .price {
+      color: green;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #219150;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Jenis Sepatu Adidas</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <img src="adidas superstar.jpeg" alt="Produk 1">
+    <h3>ADIDAS SUPERSTAR</h3>
+    <p>Adidas Superstar adalah sepatu sneakers klasik dari Adidas yang terkenal dengan desain “shell toe” (ujung seperti kerang). Sepatu ini awalnya dibuat untuk olahraga basket, tetapi sekarang lebih populer sebagai fashion streetwear karena nyaman, kuat, dan mudah dipadukan dengan berbagai gaya pakaian.
+</p>
+   
+   
+  </div>
+
+  <div class="card">
+    <img src="adidas evo sl.jpeg" alt="Produk 2">
+    <h3>ADIDAS EVO SL</h3>
+    <p>Adidas Adizero Evo SL adalah sepatu lari ringan dengan bantalan Lightstrike Pro yang responsif, tanpa carbon plate, cocok untuk tempo run, interval, dan latihan harian yang butuh kecepatan dan kenyamanan.
+</p>
+   
+  </div>
+
+  <div class="card">
+    <img src="adidas terrex.jpeg" alt="Produk 3">
+    <h3>ADIDAS TERREX</h3>
+    <p>Adidas Terrex adalah lini sepatu dan perlengkapan outdoor dari Adidas yang dirancang khusus untuk aktivitas di alam seperti trail running, hiking, dan trekking, dengan fokus pada daya cengkeram kuat di medan licin atau berbatu, ketahanan terhadap cuaca, serta perlindungan kaki yang lebih stabil dibanding sepatu lari jalan biasa, sehingga cocok digunakan di jalur gunung, hutan, dan medan tidak rata.
+</p>
+   
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Toko Sepatu Adidas</p>
+</footer>
+
+<script>
+  function beli(namaProduk) {
+    alert("Kamu memilih: " + namaProduk);
+  }
+</script>
+
+
+  <a href="jack2.html" class="btn">back
+    
+  </a>
+</body>
+</html>
